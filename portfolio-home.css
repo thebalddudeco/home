@@ -156,9 +156,9 @@ body.gallery-open .portfolio-header,body.gallery-open main,body.gallery-open .ho
 /* Main-page intro follows the clear, centered content prompt. */
 .portfolio-intro{box-sizing:border-box;min-height:min(74svh,620px);padding:clamp(72px,9vw,132px) 5%;flex-direction:column;gap:18px;background:#fff}
 .portfolio-intro>.eyebrow{margin:0;color:#62625e;font-size:10px;line-height:1.5;letter-spacing:.14em}
-.portfolio-intro h1{width:100%;max-width:none;margin:0;font-size:clamp(44px,5.05vw,88px);line-height:1;letter-spacing:-.02em;font-weight:400;text-wrap:balance}
+.portfolio-intro h1{width:100%;max-width:none;margin:0;font-size:clamp(56px,7vw,112px);line-height:1;letter-spacing:-.02em;font-weight:400;text-wrap:balance}
 .portfolio-intro-note{max-width:720px;margin:0;color:#62625e;font-size:clamp(16px,1.15vw,19px);line-height:1.5}
-@media(max-width:600px){.portfolio-intro{min-height:72svh;padding:70px 5%;gap:16px}.portfolio-intro h1{font-size:clamp(37px,9vw,54px);line-height:1.02}.portfolio-intro-note{font-size:15px}}
+@media(max-width:600px){.portfolio-intro{min-height:72svh;padding:70px 5%;gap:16px}.portfolio-intro h1{font-size:clamp(42px,11vw,68px);line-height:1.02}.portfolio-intro-note{font-size:15px}}
 
 /* Google rating and testimonials close the homepage above the footer. */
 .centered-proof{width:90%;margin:0 auto;box-sizing:border-box;padding:clamp(82px,9vw,132px) 0;background:#fff;text-align:center;border-top:1px solid #dededc}
