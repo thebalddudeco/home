@@ -18,4 +18,7 @@
 .portrait-gallery[open] .portrait-toggle::after{content:"−";font-size:15px}
 .portrait-gallery-content{padding:0 42px 24px 50px;color:#666;font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.5}
 .portrait-gallery-content p{margin:0}
-@media(max-width:700px){.editorial-portraits-page main{width:90%}.portrait-intro{padding:94px 0 78px}.portrait-intro h1{font-size:clamp(58px,16vw,100px)}.portrait-directory{grid-template-columns:1fr;gap:56px;padding-bottom:90px}.portrait-gallery summary{grid-template-columns:30px 1fr auto 22px;gap:8px}.portrait-state{font-size:9px}.portrait-gallery-content{padding-left:38px}}
+.portrait-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
+.portrait-photo-grid figure{min-width:0;margin:0}
+.portrait-photo-grid img{display:block;width:100%;height:auto;object-fit:contain;background:#f3f2ef}
+@media(max-width:700px){.editorial-portraits-page main{width:90%}.portrait-intro{padding:94px 0 78px}.portrait-intro h1{font-size:clamp(58px,16vw,100px)}.portrait-directory{grid-template-columns:1fr;gap:56px;padding-bottom:90px}.portrait-gallery summary{grid-template-columns:30px 1fr auto 22px;gap:8px}.portrait-state{font-size:9px}.portrait-gallery-content{padding-left:38px}.portrait-photo-grid{gap:10px}}
