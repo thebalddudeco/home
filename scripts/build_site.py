@@ -43,7 +43,15 @@ if feed.exists():
     shutil.copy2(feed, OUTPUT / feed.name)
 total = sum(p.stat().st_size for p in OUTPUT.rglob('*') if p.is_file())
 if converted_sources:
-    obsolete = [p for p in OUTPUT.rglob('*') if p.suffix.lower() in ('.jpg', '.jpeg', '.png', '.mp4', '.mov')]
+    # Editorial portrait galleries intentionally publish JPEG files when the user supplies JPEG selects.
+    obsolete = [
+        p for p in OUTPUT.rglob('*')
+        if p.suffix.lower() in ('.jpg', '.jpeg', '.png', '.mp4', '.mov')
+        and not (
+            p.suffix.lower() in ('.jpg', '.jpeg')
+            and p.relative_to(OUTPUT).parts[:2] == ('assets', 'editorial-portraits')
+        )
+    ]
     if obsolete:
         raise RuntimeError(f'Unconverted public media: {obsolete[0].relative_to(OUTPUT)}')
 print(f'Public website built: {total / 1024**2:.1f} MB. Source photographs unchanged.')
